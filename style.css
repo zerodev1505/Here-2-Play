@@ -1,0 +1,110 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    height: 100vh;
+    flex-direction: column;
+    font-family: sans-serif;
+    background: #ffffff;
+    background-size: 70px;
+    align-content: center;
+}
+.a2 {
+    display: block;
+    background: #ffffff;
+    color:#000000;
+    padding: 15px;
+    cursor: pointer;
+    text-decoration: none;
+    width: 320px;
+    text-align: center;
+    border-radius: 5px;
+    font-size: 20px;
+    cursor: pointer; 
+    border: 6px solid rgb(66, 65, 65);
+    text-size-adjust: 0.1px;
+  }
+  .a2:hover {
+    background: #dfd6d6;
+    border: 5px solid rgb(66, 65, 65);
+  }
+p {
+  color: #3a3e3f;
+  text-align: left;
+  }
+.p {
+  color: black;
+}
+.game_name:hover {
+  scale: 1.3;
+  }
+section{
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid #3a3e3f;
+  padding: 20px;
+}
+.section2 {
+  width: 20%;
+  align-items: flex-start;
+  background: #000000;
+  position: fixed;      /* <-- changed from absolute to fixed */
+  right: 0;
+  left: auto;
+  top: 0;
+  bottom: 0;
+  height: 100vh;        /* full viewport height */
+  padding: 20px;
+  background-image: url(https://scontent.fcai21-3.fna.fbcdn.net/v/t39.30808-6/491270581_122126635778748795_1535918113676666212_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=127cfc&_nc_ohc=fFMpbRO0jt4Q7kNvwGxWNV0&_nc_oc=AdkPDWVfV0qiEfWsetxM8U5GG6D2qmJHVK2-Pw4fcald44NA6RXWAfpTU5Qsq7jhlM8&_nc_zt=23&_nc_ht=scontent.fcai21-3.fna&_nc_gid=GZmye1n8Vo4vEN2s5BrphQ&oh=00_AfJykWgP6QpbcXNKJo4oT653tflGL5Fq6XCeTLWhV1kT1Q&oe=6828381D);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+h1 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  text-align: center;
+  color: #3a3e3f;
+}
+.cs_cz {
+  scale: 0.6;
+  padding-top: 550px;
+}
+.cod_1 {
+  scale: 1.5;
+  padding-bottom: 50px;
+}
+.btn {
+    padding: 8px 14px;
+    cursor: pointer; 
+    border: 2px solid black;
+    box-shadow: 2px 2px 0 0 white, 4px 4px 0 0 black;
+    transition-duration: 200ms;
+}
+.btn:hover {
+    box-shadow: 3px 3px 0 0 white, 6px 6px 0 0 black;
+    transform: translate(-2px, -2px);
+}
+.FIFA07 {
+  scale: 1.5;
+  margin-top: 100px; /* Adjust as needed */
+  margin-bottom: 100px;
+}
+.Ingamefifa7 {
+  scale: 0.4;
+  margin: 1px;
+}
+.div1 {
+  scale: 0.3;
+  margin-top: -50px;
+}
